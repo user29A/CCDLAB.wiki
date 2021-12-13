@@ -6,14 +6,15 @@ and here: https://link.springer.com/article/10.1007/s12036-020-09689-w
 
 CCDLAB provides graphical user interface functionality for such things as:
 
-View, manipulate, and save FITS primary image data and image extensions
-View & manipulate FITS image headers
-View FITS Bintable extensions
-Batch processing, viewing, and saving of FITS images
-Searching FITS files on disk
-General image reduction techniques
-Source detection and characterization
-Create World Coordinate Solutions automatically or manually for FITS images
+* View, manipulate, and save FITS primary image data and image extensions
+* View & manipulate FITS image headers
+* View FITS Bintable extensions
+* Batch processing, viewing, and saving of FITS images
+* Searching FITS files on disk
+* General image reduction techniques
+* Source detection and characterization
+* Create World Coordinate Solutions automatically or manually for FITS images
+
 It is written for the Windows Platform - Windows 7 and higher.
 
 It may be installed via the releases page: https://github.com/user29A/CCDLAB/releases
