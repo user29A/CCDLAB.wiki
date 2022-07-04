@@ -12,7 +12,7 @@ But for specific CCDLAB instructions:
 4)	If one right-clicks on the “PSE_1” drop-down which appears, one may create additional PSE’s for comparison, if desired, etc.
 5)	One may also view tables of the PSE results, and if the table is double-clicked on an entry CCDLAB will show you where it is.
 
-Of course, this only identifies the point sources, and the photometric extraction is only for the specified kernel. For more accurate photometry, one may wish to perform more accurate extraction one the source are identified. This can be done in two ways:
+Of course, this only identifies the point sources, and the photometric extraction is only for the specified kernel. For more accurate photometry, one may wish to perform more accurate extraction once the source are identified. This can be done in two ways:
 1)	If one has a small number of sources with clean surroundings, one may use the “COG” tab below the PSE tab in order to perform Curve of Growth or aperture photometry on sources.
 a.	Place the ROI (region of interest subwindow) over a source, go to COG tab, check “View COG”, and press “Do COG”. One will see a plot of the aperture photometry.
 b.	Play with the “Fit the Last N Points” number until a good fit is produced for the background.
