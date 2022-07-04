@@ -14,6 +14,7 @@ But for specific CCDLAB instructions:
 
 Of course, this only identifies the point sources, and the photometric extraction is only for the specified kernel. For more accurate photometry, one may wish to perform more accurate extraction once the source are identified. This can be done in two ways:
 1)	If one has a small number of sources with clean surroundings, one may use the “COG” tab below the PSE tab in order to perform Curve of Growth or aperture photometry on sources.
+
 a.	Place the ROI (region of interest subwindow) over a source, go to COG tab, check “View COG”, and press “Do COG”. One will see a plot of the aperture photometry.
 b.	Play with the “Fit the Last N Points” number until a good fit is produced for the background.
 c.	The intercept of the fit equation are the total counts for the source. Use this for photometric conversion to magnitude as per the Tandon photometric calibration paper.
