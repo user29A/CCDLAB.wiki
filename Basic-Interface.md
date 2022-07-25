@@ -1,1 +1,1 @@
-stub
+![](https://climateofsophistry.files.wordpress.com/2022/07/basic-interface-1.jpg)
